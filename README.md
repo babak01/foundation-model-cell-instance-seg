@@ -1,4 +1,4 @@
-# Merck Coding Assignment — Cell Instance Segmentation with a Foundation-Model Backbone (DINOv2)
+# Cell Instance Segmentation with a Foundation-Model Backbone (DINOv2)
 
 **Candidate:** Babak V‑Ghaffari, Ph.D.  
 **Goal:** Demonstrate how a computational pathology foundation model (**UNI or similar backbone**) can be repurposed for **fine‑grained cell instance segmentation** using the **BCCD dataset**.
