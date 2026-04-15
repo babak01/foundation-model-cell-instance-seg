@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+BCCD/
+outputs/executed_notebook.ipynb
+outputs/executed_report.html
