@@ -1,6 +1,5 @@
 # Cell Instance Segmentation with a Foundation-Model Backbone (DINOv2)
 
-**Candidate:** Babak V‑Ghaffari, Ph.D.  
 **Goal:** Demonstrate how a computational pathology foundation model (**UNI or similar backbone**) can be repurposed for **fine‑grained cell instance segmentation** using the **BCCD dataset**.
 
 > **Important note on UNI access:** I attempted to obtain access to the **UNI** model/weights (via Mahmood’s access/distribution process), but I did not receive access in time to use UNI in this submission. To remain aligned with the instruction “UNI **or similar backbone**” *and* keep the work fully reproducible, I used **DINOv2 ViT‑S/14** as a public, foundation‑model backbone with the same adaptation pattern (foundation encoder → task‑specific decoder/heads).
