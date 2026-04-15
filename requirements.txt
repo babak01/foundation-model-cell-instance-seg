@@ -1,0 +1,27 @@
+# requirements.txt
+# Minimal runtime dependencies for the Merck coding assignment.
+#
+# NOTE on PyTorch:
+# - If you need GPU acceleration, install the correct CUDA-enabled torch build for your system.
+# - If you are on CPU-only machines, pip can still install a CPU build.
+#
+# In many org environments, reviewers may already have torch installed; this file keeps it explicit.
+
+numpy>=1.23
+opencv-python>=4.7
+matplotlib>=3.6
+pillow>=9.5
+tqdm>=4.66
+
+# COCO-style mAP for segmentation
+pycocotools>=2.0.7
+
+# Notebook execution
+jupyter>=1.0
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.25
+
+# Model + training/inference
+torch>=2.0
+torchvision>=0.15

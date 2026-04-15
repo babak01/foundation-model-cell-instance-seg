@@ -1,0 +1,13 @@
+# environment.yml (optional)
+# Conda-based environment for easier installs (Linux/macOS recommended).
+# If your org has a standardized PyTorch install, feel free to omit torch/cuda here.
+
+name: merck-dinov2-seg
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,19 @@
+# Better detail (must be divisible by 14 for dinov2_vits14 patch grid)
+INPUT_SIZE = 1120  # or 896 if VRAM limited
+BATCH_SIZE = 1     # increase if you have VRAM headroom
+
+USE_WATERSHED = True
+MORPH_K = 3
+MORPH_OPEN_ITERS = 1
+MORPH_CLOSE_ITERS = 1
+WS_SEED_THR = 0.45
+WS_BG_DILATE_ITERS = 2
+
+BOUNDARY_SUPPRESS_ALPHA = 0.65
+USE_PRED_DISTANCE_FOR_SEEDS = True
+
+LAMBDA_BOUNDARY = 0.6
+LAMBDA_DISTANCE = 0.3
+BOUNDARY_POS_WEIGHT = 6.0
+
+MATCH_IOU_THR = 0.50
